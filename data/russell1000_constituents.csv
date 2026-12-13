@@ -13,7 +13,6 @@ Advanced Energy,AEIS,Information Technology,Semiconductor Materials & Equipment
 Advanced Micro Devices,AMD,Information Technology,Semiconductors
 AECOM,ACM,Industrials,Construction & Engineering
 AeroVironment,AVAV,Industrials,Aerospace & Defense
-AES Corporation,AES,Utilities,Independent Power Producers & Energy Traders
 Affiliated Managers Group,AMG,Financials,Asset Management & Custody Banks
 Affirm Holdings,AFRM,Information Technology,
 Aflac,AFL,Financials,Life & Health Insurance
@@ -124,7 +123,6 @@ Berkshire Hathaway,BRK.B,Financials,Multi-Sector Holdings
 Best Buy,BBY,Consumer Discretionary,Computer & Electronics Retail
 Bill.com,BILL,Information Technology,
 Bio-Rad Laboratories,BIO,Health Care,Life Sciences Tools & Services
-Bio-Techne,TECH,Health Care,Life Sciences Tools & Services
 Biogen,BIIB,Health Care,Biotechnology
 BioMarin Pharmaceutical,BMRN,Health Care,
 Birkenstock,BIRK,Consumer Discretionary,Footwear
@@ -298,6 +296,7 @@ DoorDash,DASH,Consumer Discretionary,Interactive Media & Services
 Dover Corporation,DOV,Industrials,Industrial Machinery & Supplies & Components
 Dow Inc.,DOW,Materials,Commodity Chemicals
 Doximity,DOCS,Health Care,
+DPC Holdings,DPC,Industrials,Aerospace & Defense
 DraftKings,DKNG,Consumer Discretionary,
 Dropbox,DBX,Information Technology,
 DT Midstream,DTM,Energy,
@@ -369,6 +368,7 @@ FedEx,FDX,Industrials,Air Freight & Logistics
 FedEx Freight,FDXF,Industrials,Cargo Ground Transportation
 Ferguson Enterprises,FERG,Industrials,Industrial Machinery & Supplies & Components
 Fermi Inc.,FRMI,Real Estate,
+Fervo Energy,FRVO,Utilities,
 Fidelity National Financial,FNF,Financials,
 Fidelity National Information Services,FIS,Financials,Transaction & Payment Processing Services
 Fifth Third Bancorp,FITB,Financials,Regional Banks
@@ -482,6 +482,7 @@ Incyte,INCY,Health Care,Biotechnology
 Ingersoll Rand,IR,Industrials,Industrial Machinery & Supplies & Components
 Ingram Micro,INGM,Information Technology,Technology Distributors
 Ingredion,INGR,Consumer Staples,Agricultural Products & Services
+Innio N.V.,INIO,Industrials,
 Insmed,INSM,Health Care,Biotechnology
 Insulet,PODD,Health Care,
 Intel,INTC,Information Technology,Semiconductors
@@ -579,7 +580,6 @@ LyondellBasell,LYB,Materials,Specialty Chemicals
 M&T Bank,MTB,Financials,Regional Banks
 MACOM Technology Solutions,MTSI,Information Technology,Semiconductors
 "Macy's, Inc.",M,Consumer Discretionary,Department Stores
-Madison Square Garden Sports,MSGS,Communication Services,
 Madrigal Pharmaceuticals,MDGL,Health Care,
 Manhattan Associates,MANH,Information Technology,
 Maplebear Inc.,CART,Consumer Staples,Food Retail
@@ -639,6 +639,8 @@ MP Materials,MP,Materials,Diversified Metals & Mining
 MSA Safety,MSA,Industrials,Office Services & Supplies
 MSC Industrial Direct,MSM,Industrials,Trading Companies & Distributors
 MSCI,MSCI,Financials,Financial Exchanges & Data
+MSG Knickerbockers,MSGK,Communication Services,
+MSG Rangers,MSGR,Communication Services,
 Mueller Industries,MLI,Industrials,Industrial Machinery & Supplies & Components
 Murphy USA,MUSA,Consumer Discretionary,
 "Nasdaq, Inc.",NDAQ,Financials,Financial Exchanges & Data
@@ -750,6 +752,7 @@ Qnity Electronics,Q,Information Technology,Semiconductor Materials & Equipment
 Qorvo,QRVO,Information Technology,Semiconductors
 Qualcomm,QCOM,Information Technology,Semiconductors
 Quanta Services,PWR,Industrials,Construction & Engineering
+Quantinuum,QNT,Information Technology,
 QuantumScape,QS,Consumer Discretionary,
 Quest Diagnostics,DGX,Health Care,Health Care Services
 "QXO, Inc.",QXO,Industrials,
